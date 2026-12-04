@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero.svg" width="100%" alt="Harsh Shah, software engineer at Pragya Innovation Labs. I build software for businesses: desk ERPs, voice agents, encrypted chat and on-device AI. 7 products, 16 repositories, 8 languages, 36 modules in the HMS.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+  <img src="assets/intro.svg" width="100%" alt="Harsh Shah, software engineer at Pragya Innovation Labs. I build software for businesses: desk ERPs, voice agents, encrypted chat and on-device AI. 7 products, 16 repositories, 8 languages, 36 modules in the HMS.">
 </picture>
 
 <a href="https://pragyailabs.com/research/ai-for-freight">

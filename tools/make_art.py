@@ -288,7 +288,7 @@ def footer(p):
 
 # ---------------------------------------------------------------- main
 
-ART = {'hero': hero, 'tms': tms, 'projects': projects, 'stack': stack, 'footer': footer}
+ART = {'intro': hero, 'tms': tms, 'projects': projects, 'stack': stack, 'footer': footer}
 
 
 def main():
